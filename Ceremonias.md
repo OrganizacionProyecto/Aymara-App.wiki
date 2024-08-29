@@ -33,9 +33,15 @@
   <ul>
      <li><h3>Objetivo:</h3>
      Realizar una revisión diaria del progreso del Sprint 0.</li>
-     </li>
+     <li><h3>Frecuencia:</h3>
+     Se lleva a cabo cada algunos días durante todo el Sprint 0.</li>
+     <li><h3>Integrantes:</h3>
+     Equipo de Desarrollo y Scrum Master.</li>
      <li><h3>Reuniones:</h3>
-         <ul>
+         <ul> 
+          <li><h4>17/08/2024:</h4>
+
+         </ul>
 
   </ul> 
   
