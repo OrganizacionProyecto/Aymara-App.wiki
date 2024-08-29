@@ -46,7 +46,7 @@
          </ul>
          <ul> 
           <li><h4>21/08/2024: Selección de la API a utilizar</h4></li>
-          <ol>Elección de de que API utilizaremos en el proyecto.</ol>
+          <ol>Elección de que API utilizaremos en el proyecto.</ol>
          </ul>
          <ul> 
           <li><h4>22/08/2024: Ultimando detalles en Android Studio</h4></li>
