@@ -60,7 +60,7 @@
           </ul>
           <ul> 
           <li><h4>28/08/2024: Entrega Sprint 0</h4></li>
-          <ol>Ultimar y organizar tarea para la entrega del Sprint 0.</ol>
+          <ol>Ultimar y organizar tareas para la entrega del Sprint 0.</ol>
           </ul>
   </ul> 
   
