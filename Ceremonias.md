@@ -39,16 +39,16 @@
      Equipo de Desarrollo y Scrum Master.</li>
      <li><h3>Reuniones:</h3>
          <ul> 
-          <li><h4>17/08/2024: Primer meet del cuatrimestre</h4>
+          <li><h4>17/08/2024: Primer meet del cuatrimestre</h4></li>
           Se incorpora un nuevo integrante al equipo de desarrollo.
           Se explica a rasgos generales nuestro proyecto y sus objetivos.
-          Se organizan tares generales para la puesta en marcha de los trabajos correspondientes.</li>
+          Se organizan tares generales para la puesta en marcha de los trabajos correspondientes.
          </ul>
 
   </ul> 
   
 
-  </ul> 
+  
   <li><h2>Review (Revisión del Sprint)</h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
