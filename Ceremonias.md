@@ -22,7 +22,7 @@
                     <li>Definir la estructura de páginas en la Wiki del repositorio en GitHub a fin de poder documentar: Nombre y apellido de los integrantes del equipo como así también los roles de cada quién, registro de ceremonias de scrum: planning, review y retrospective, documento IEEE830 del proyecto.</li>
                 </ol> 
            </li>    
-           <li>Establecer un plazo de entrega (fecha de cierre 26/04).</li>
+           <li>Establecer un plazo de entrega (fecha de cierre 29/08).</li>
            <li>Discutir los objetivos y las expectativas para el Sprint 0.</li>
          </ul>
      </li>
@@ -50,10 +50,7 @@
      <li><h3>Participantes:</h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
      <li><h3>Agenda:</h3>
-         <ul>
 
-         </ul>
-     </li>
   </ul> 
   <li><h2>Retrospective (Retrospectiva del Sprint)</h2></li>
   <ul>
@@ -64,10 +61,7 @@
      <li><h3>Participantes:</h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
      <li><h3>Agenda:</h3>
-         <ul>
 
-         </ul>
-     </li>
   </ul> 
 </ul>
 
@@ -108,10 +102,7 @@
      <li><h3>Participantes:</h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
      <li><h3>Agenda:</h3>
-         <ul>
 
-         </ul>
-     </li>
   </ul> 
   <li><h2>Retrospective (Retrospectiva del Sprint)</h2></li>
   <ul>
@@ -122,10 +113,7 @@
      <li><h3>Participantes:</h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
      <li><h3>Agenda:</h3>
-         <ul>
 
-         </ul>
-     </li>
   </ul> 
 </ul>
 
@@ -166,10 +154,7 @@
      <li><h3>Participantes:</h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
      <li><h3>Agenda:</h3>
-         <ul>
-
-         </ul>
-     </li>
+  
   </ul> 
   <li><h2>Retrospective (Retrospectiva del Sprint)</h2></li>
   <ul>
@@ -180,9 +165,6 @@
      <li><h3>Participantes:</h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
      <li><h3>Agenda:</h3>
-         <ul>
-
-         </ul>
      </li>
   </ul> 
 </ul>
