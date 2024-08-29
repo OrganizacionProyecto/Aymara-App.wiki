@@ -39,8 +39,10 @@
      Equipo de Desarrollo y Scrum Master.</li>
      <li><h3>Reuniones:</h3>
          <ul> 
-          <li><h4>17/08/2024:</h4>
-
+          <li><h4>17/08/2024: Primer meet del cuatrimestre</h4>
+          Se incorpora un nuevo integrante al equipo de desarrollo.
+          Se explica a rasgos generales nuestro proyecto y sus objetivos.
+          Se organizan tares generales para la puesta en marcha de los trabajos correspondientes.
          </ul>
 
   </ul> 
@@ -52,7 +54,7 @@
      <li><h3>Objetivo:</h3>
      Mostrar el trabajo completado durante el Sprint 0 y obtener retroalimentación.</li>
      <li><h3>Fecha de la ceremonia:</h3> 
-     .</li>
+     </li>
      <li><h3>Participantes:</h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
      <li><h3>Agenda:</h3>
