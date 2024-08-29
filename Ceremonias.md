@@ -42,7 +42,7 @@
           <li><h4>17/08/2024: Primer meet del cuatrimestre</h4>
           Se incorpora un nuevo integrante al equipo de desarrollo.
           Se explica a rasgos generales nuestro proyecto y sus objetivos.
-          Se organizan tares generales para la puesta en marcha de los trabajos correspondientes.
+          Se organizan tares generales para la puesta en marcha de los trabajos correspondientes.</li>
          </ul>
 
   </ul> 
