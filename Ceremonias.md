@@ -44,7 +44,24 @@
           <ol>Se explica a rasgos generales nuestro proyecto y sus objetivos.</ol>
           <ol>Se organizan tares generales para la puesta en marcha de los trabajos correspondientes.</ol>
          </ul>
-
+         <ul> 
+          <li><h4>21/08/2024: Selección de la API a utilizar</h4></li>
+          <ol>Elección de de que API utilizaremos en el proyecto.</ol>
+         </ul>
+         <ul> 
+          <li><h4>22/08/2024: Ultimando detalles en Android Studio</h4></li>
+          <ol>Puesta en común de errores al instalar Android Studio.</ol>
+          <ol>Solución de problemas encontrados al instalar Android Studio.</ol>
+          </ul>
+          <ul> 
+          <li><h4>27/08/2024: Problemas con la instalación de HAXM.</h4></li>
+          <ol>Solución en algunos casos, planteo de posibles soluciones a quien no se pudo solucionar.</ol>
+          <ol>Se planteo la utilización de dispositivos físico mediante wifi como alternativa mas viable.</ol>
+          </ul>
+          <ul> 
+          <li><h4>28/08/2024: Entrega Sprint 0</h4></li>
+          <ol>Ultimar y organizar tarea para la entrega del Sprint 0.</ol>
+          </ul>
   </ul> 
   
 
