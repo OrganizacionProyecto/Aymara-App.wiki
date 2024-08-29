@@ -40,9 +40,9 @@
      <li><h3>Reuniones:</h3>
          <ul> 
           <li><h4>17/08/2024: Primer meet del cuatrimestre</h4></li>
-          <lo>Se incorpora un nuevo integrante al equipo de desarrollo.</lo>
-          <lo>Se explica a rasgos generales nuestro proyecto y sus objetivos.</lo>
-          <lo>Se organizan tares generales para la puesta en marcha de los trabajos correspondientes.</lo>
+          <ol>Se incorpora un nuevo integrante al equipo de desarrollo.</ol>
+          <ol>Se explica a rasgos generales nuestro proyecto y sus objetivos.</ol>
+          <ol>Se organizan tares generales para la puesta en marcha de los trabajos correspondientes.</ol>
          </ul>
 
   </ul> 
