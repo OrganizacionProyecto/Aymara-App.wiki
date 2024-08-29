@@ -1,2 +1,6 @@
 
-Equipo Codemasters
+# Equipo
+
+## Integrantes
+
+# Proyecto
