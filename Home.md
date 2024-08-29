@@ -81,3 +81,5 @@
 ### Nombre del proyecto: 
 Aymara-App
 ### Descripcion:
+
+<p>Aymara-App es la aplicación móvil para mejorar la experiencia de compra en nuestra dietética. La aplicación ofrece una interfaz intuitiva y amigable, adecuada tanto para usuarios finales como para el personal administrativo. Los usuarios pueden explorar un catálogo de productos dietéticos y saludables, realizar compras en línea, gestionar sus cuentas y recibir recomendaciones personalizadas. El personal administrativo, por su parte, cuenta con un panel de control sencillo y eficaz para gestionar el inventario, procesar pedidos, generar informes de ventas y administrar la relación con los clientes.</p>
