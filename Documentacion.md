@@ -4,3 +4,12 @@ Link del documento:
 # Historias de Usuario
 Link del documento:
 [Historias de Usuario](https://docs.google.com/spreadsheets/d/1VWJ661D8ZjMc0wmWxP_1XWU_JmeEDqzX/edit?gid=73029950#gid=73029950)
+# Plan de Seguridad
+Link del documento:
+[Plan de seguridad](https://docs.google.com/document/d/15EoNHywkly90I1GG3amzJjFX9k1LImm4Jaudr5F4S-M)
+# Autenticación JWT:
+Link del documento:
+[Autenticacion JWT](https://docs.google.com/document/d/1iO_tEKRYsKtW5oFq9FkTXDtDsswmO3c-)
+# Test Case:
+[Test Case](https://docs.google.com/spreadsheets/d/1cLNp9II2041m4myZ8GhNLNgIDBLMPcGf/)
+
