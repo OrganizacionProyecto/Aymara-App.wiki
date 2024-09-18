@@ -99,10 +99,27 @@
      <li><h3>Objetivo:</h3>
      Planificar el trabajo para abordar en el Sprint 1.</li>
      <li><h3>Fecha de la Ceremonia:</h3> 
-     Antes del inicio del Sprint 1.</li>
+     4/09/2024.</li>
      <li><h3>Participantes:</h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
      <li><h3>Agenda:</h3>
+         <ul>
+            <li>Pautas de trabajo para el Sprint 1, que incluyen:
+                  <ol> 
+                    <li>Lectura del Sprint 1 con sus requerimientos.</li> 
+                    <li>Listado de Tareas, establecemos prioridades para su ejecución.</li>
+	      <li> Elaboración de archivos en Drive para cumplimentar con los Test Case y tareas asignadas.</li>
+                    <li>Debate sobre la BD y planto de colgar la Api en la nube para facilitar la accesibilidad a la app.</li>
+	       <li>Usos de la herramienta Figma</li>
+                       <li>Resolución de conflictos para  ejecutar el Android Studio.</li>
+           <li>Establecer un plazo de entrega (fecha de cierre 29/08).</li>
+           <li>Discutir los objetivos y las expectativas para el Sprint 1.</li>
+         </ul>
+     </li>
+  </ul>
+
+
+
 
 
   </ul>
@@ -110,20 +127,47 @@
   <ul>
      <li><h3>Objetivo:</h3>
      Realizar una revisión diaria del progreso del Sprint 1.</li>
-     </li>
+     <li><h3>Frecuencia:</h3>
+     Se lleva a cabo prácticamente a diario durante todo el Sprint 1.</li>
+     <li><h3>Integrantes:</h3>
+     Equipo de Desarrollo y Scrum Master.</li>
      <li><h3>Reuniones:</h3>
-         <ul>
-
+         <ul> 
+          <li><h4>07/09/2024</h4></li>
+          <ol>Puesta en común de los Figma de cada uno asignados previamente.</ol>
+          <ol>Se definen colores y formatos de cada uno de los Fragments.</ol>
+          <ol>Se organizan tareas generales y estructura de archivos para la puesta en marcha de los trabajos correspondientes.</ol>
+         </ul>
+         <ul> 
+          <li><h4>08/09/2024: Resolución de conflictos Android Studio/Github</h4></li>
+          <ol>Algunos integrantes presentaron inconvenientes para conectar Android Studio y Github como asi también conflictos en la validación del 
+            segundo factor solicitado por Github.</ol>
+         </ul>
+         <ul> 
+          <li><h4>10/09/2024: Ultimando detalles en Android Studio</h4></li>
+          <ol>Pruebas de commits en Android Studio.</ol>
+          <ol>Diseños de logos y vistas.</ol>
+          </ul>
+          <ul> 
+          <li><h4>16/09/2024: Detección de archivos mal subidos a Github.</h4></li>
+          <ol>Se plantea esquemas de ramas por fragments.<ol>
+          <ol>Se resuelven los conflictos con los archivos mal cargados a Github.</ol>
+          </ul>
+          <ul> 
+          <li><h4>18/09/2024: Entrega Sprint 1</h4></li>
+           <ol>Revisión de los requerimientos solicitados.</ol>
+          <ol>Ultimar detalles para la entrega.</ol>
+          </ul>
   </ul> 
   
 
-  </ul> 
+  
   <li><h2>Review (Revisión del Sprint)</h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
      Mostrar el trabajo completado durante el Sprint 1 y obtener retroalimentación.</li>
      <li><h3>Fecha de la ceremonia:</h3> 
-     .</li>
+     </li>
      <li><h3>Participantes:</h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
      <li><h3>Agenda:</h3>
@@ -132,8 +176,8 @@
   <li><h2>Retrospective (Retrospectiva del Sprint)</h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
-     Reflexionar sobre el Sprint 1 y buscar mejoras en el proceso.</li>
-     <li><h3>Fecha de la Ceremonia:</h3> 
+     Reflexionar sobre el Sprint 1 y buscar mejoras en el proceso, siendo exitoso el método para resolver los conflictos que se presentaron durante el mismo.</li>
+     <li><h3>Fecha de la Ceremonia:18/09/2024</h3> 
      .</li>
      <li><h3>Participantes:</h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
