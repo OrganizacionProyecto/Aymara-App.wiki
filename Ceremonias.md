@@ -194,9 +194,20 @@
   <ul>
      <li><h3>Objetivo:</h3>
      Planificar el trabajo para abordar en el Sprint 2.</li>
-     <li><h3>Fecha de la Ceremonia:</h3> 
+     <li><h3>Fecha de la Ceremonia:219/09/2024</h3> 
      Antes del inicio del Sprint 2.</li>
-     <li><h3>Participantes:</h3> 
+     <li><h3>Participantes:</h3>
+TODOS PRESENTES 
+
+                            * Camino Alonso Joaquin Nicolas
+                            *  Martin, Nicolas Emanuel   
+                            * Figueroa, Nicolas 
+                            *  Coronel, Maria 
+                            * Camino, Walter Daniel 
+                            * Cogot, Cecilia Edith  
+                            * Bonzon, Gabriel Ignacio 
+                            * Acosta Gomez, Antonella 
+                            * Colado, Maria Belen 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
      <li><h3>Agenda:</h3>
 
