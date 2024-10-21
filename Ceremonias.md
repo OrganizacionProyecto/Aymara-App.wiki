@@ -194,8 +194,8 @@
   <ul>
      <li><h3>Objetivo:</h3>
      Planificar el trabajo para abordar en el Sprint 2.</li>
-     <li><h3>Fecha de la Ceremonia:219/09/2024</h3> 
-     Antes del inicio del Sprint 2.</li>
+     <li><h3>Fecha de la Ceremonia:19/09/2024</h3> 
+      Inicio del Sprint 2.</li>
      <li><h3>Participantes:</h3>
 TODOS PRESENTES 
 
@@ -215,7 +215,7 @@ TODOS PRESENTES
   <li><h2>Daily Meeting : </h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
-     Reunion con todo el equipo para la realización del Sprint 2.  </li>
+     Reunion con todo el equipo para la realización del Sprint 2.División de tareas  </li>
      </li>
      <li><h3>Reuniones: 20/09/2024 </h3>
          <ul>
@@ -238,8 +238,8 @@ TODOS PRESENTES
   </ul>
   <li><h2>Daily Meeting : </h2></li>
   <ul>
-     <li><h3>Objetivo:se optimizaron detalles de Activitys </h3>
-     Reunion con todo el equipo para la realización del Sprint 2.  </li>
+     <li><h3>Objetivo: </h3>
+    Se optimizaron detalles de Activitys  </li>
      </li>
      <li><h3>Reuniones: 10/10/2024 </h3>
          <ul>
