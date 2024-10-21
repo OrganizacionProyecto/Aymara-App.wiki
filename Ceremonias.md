@@ -202,7 +202,7 @@
 
 
   </ul>
-  <li><h2>Daily Meeting</h2></li>
+  <li><h2>Daily Meeting : 20/09/2024</h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
      Realizar una revisión diaria del progreso del Sprint 2.</li>
