@@ -263,9 +263,10 @@ Estructura navbar e iconos de menues.   </ul>
   <li><h2>Daily Meeting : </h2></li>
   <ul>
      <li><h3>Objetivo: </h3>
-    Se optimizaron detalles de Activitys  </li>
+    Optimizar detalles de Activitys. Fusionar Activitys grupales a Activity Main. 
+</li>
      </li>
-     <li><h3>Reuniones: 10/10/2024 </h3>
+     <li><h3>Reuniones con todo el equipo:  10/10/2024 </h3>
          <ul>
   <li><h3>Participantes: TODOS PRESENTES 
 
