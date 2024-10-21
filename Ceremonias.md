@@ -205,11 +205,22 @@
   <li><h2>Daily Meeting : </h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
-     Reunion con todo el equipo para la realización del Sprint 2. Donde hicimos la división de tareas entre los integrantes del equipo </li>
+     Reunion con todo el equipo para la realización del Sprint 2.  </li>
      </li>
      <li><h3>Reuniones: 20/09/2024 </h3>
          <ul>
-     Reunion con todo el equipo para la realización del Sprint 2. Donde hicimos la división de tareas entre los integrantes del equipo   </ul> 
+     Reunion con todo el equipo ; Donde hicimos la división de tareas entre los integrantes del equipo   </ul> 
+   <li><h3>Participantes: TODOS PRESENTES 
+
+                            * Camino Alonso Joaquin Nicolas
+                            *  Martin, Nicolas Emanuel   
+                            * Figueroa, Nicolas 
+                            *  Coronel, Maria 
+                            * Camino, Walter Daniel 
+                            * Cogot, Cecilia Edith  
+                            * Bonzon, Gabriel Ignacio 
+                            * Acosta Gomez, Antonella 
+                            * Colado, Maria Belen</h3> 
   
 
   </ul> 
@@ -219,7 +230,7 @@
      Mostrar el trabajo completado durante el Sprint 2 y obtener retroalimentación.</li>
      <li><h3>Fecha de la ceremonia:</h3> 
      .</li>
-     <li><h3>Participantes:</h3> 
+     <li><h3>Participantes:  </h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
      <li><h3>Agenda:</h3>
   
