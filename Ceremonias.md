@@ -238,7 +238,7 @@ TODOS PRESENTES
   <li><h2>Daily Meeting : </h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
-     Reunion con todo el equipo para la realización del Sprint 2.División de tareas  </li>
+    Aunar criterios de diseño y creación de Activity´s grupales  </li>
      </li>
      <li><h3>Reuniones: 25/09/2024 </h3>
          <ul>
