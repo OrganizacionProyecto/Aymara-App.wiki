@@ -219,7 +219,7 @@ TODOS PRESENTES
      </li>
      <li><h3>Reuniones: 20/09/2024 </h3>
          <ul>
-     Reunión del equipo donde realizamos la subdivisión de tareas entre los integrantes del equipo.   </ul> 
+     Reunión donde realizamos la subdivisión de tareas entre los integrantes del equipo.   </ul> 
    <li><h3>Participantes: TODOS PRESENTES 
 
                             * Camino Alonso Joaquin Nicolas
