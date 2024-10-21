@@ -200,9 +200,9 @@
 TODOS PRESENTES 
 
                             * Camino Alonso Joaquin Nicolas
-                            *  Martin, Nicolas Emanuel   
+                            * Martin, Nicolas Emanuel   
                             * Figueroa, Nicolas 
-                            *  Coronel, Maria 
+                            * Coronel, Maria 
                             * Camino, Walter Daniel 
                             * Cogot, Cecilia Edith  
                             * Bonzon, Gabriel Ignacio 
@@ -215,17 +215,17 @@ TODOS PRESENTES
   <li><h2>Daily Meeting : </h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
-     Reunion con todo el equipo para la realización del Sprint 2.División de tareas  </li>
+     Analizar tareas del Sprint 2. División de subgrupos de trabajo.  </li>
      </li>
      <li><h3>Reuniones: 20/09/2024 </h3>
          <ul>
-     Reunion con todo el equipo ; Donde hicimos la división de tareas entre los integrantes del equipo   </ul> 
+     Reunión del equipo donde realizamos la subdivisión de tareas entre los integrantes del equipo.   </ul> 
    <li><h3>Participantes: TODOS PRESENTES 
 
                             * Camino Alonso Joaquin Nicolas
-                            *  Martin, Nicolas Emanuel   
+                            * Martin, Nicolas Emanuel   
                             * Figueroa, Nicolas 
-                            *  Coronel, Maria 
+                            * Coronel, Maria 
                             * Camino, Walter Daniel 
                             * Cogot, Cecilia Edith  
                             * Bonzon, Gabriel Ignacio 
@@ -238,18 +238,17 @@ TODOS PRESENTES
   <li><h2>Daily Meeting : </h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
-    Aunar criterios de diseño y creación de Activitys grupales  </li>
+    Aunar criterios de diseño y creación de Activitys grupales. Buscar alojamiento web para la base de datos de la app </li>
      </li>
      <li><h3>Reuniones: 25/09/2024 </h3>
          <ul>
-     Reunion con todo el equipo: Confeccion y acuerdo de formatos de texto, colores de fondos y logo.
-Estructura navbar e iconos de menues.   </ul> 
+     Reunión con todo el equipo: Confección y acuerdo de formatos de texto, colores de fondos y logo. Analizamos posibilidades de acceso remoto de Base de datos a la plataforma web pythonanywhere. Estructura navbar e íconos de menúes.   </ul> 
    <li><h3>Participantes: TODOS PRESENTES 
 
                             * Camino Alonso Joaquin Nicolas
-                            *  Martin, Nicolas Emanuel   
+                            * Martin, Nicolas Emanuel   
                             * Figueroa, Nicolas 
-                            *  Coronel, Maria 
+                            * Coronel, Maria 
                             * Camino, Walter Daniel 
                             * Cogot, Cecilia Edith  
                             * Bonzon, Gabriel Ignacio 
@@ -262,18 +261,18 @@ Estructura navbar e iconos de menues.   </ul>
   </ul>
   <li><h2>Daily Meeting : </h2></li>
   <ul>
-     <li><h3>Objetivo: </h3>
-    Optimizar detalles de Activitys. Fusionar Activitys grupales a Activity Main. 
+     <li><h3> Objetivo: </h3>
+    Optimizar detalles de las Activitys.  
 </li>
      </li>
-     <li><h3>Reuniones:  10/10/2024 </h3>
-         <ul>
+     <li><h3> Reunión:  10/10/2024 </h3>
+         <ul> Analizamos modificaciones de las distintas ramas de los subgrupos.
   <li><h3>Participantes: TODOS PRESENTES 
 
                             * Camino Alonso Joaquin Nicolas
-                            *  Martin, Nicolas Emanuel   
+                            * Martin, Nicolas Emanuel   
                             * Figueroa, Nicolas 
-                            *  Coronel, Maria 
+                            * Coronel, Maria 
                             * Camino, Walter Daniel 
                             * Cogot, Cecilia Edith  
                             * Bonzon, Gabriel Ignacio 
@@ -284,7 +283,7 @@ Estructura navbar e iconos de menues.   </ul>
   <li><h2>Daily Meeting : </h2></li>
   <ul>
      <li><h3>Objetivo: </h3>
-    Unificar las ramas de los subgrupos de desarrolladores a la rama Develop para la puesta es marcha de la app 
+    Unificar las ramas de los sub-grupos de desarrolladores a la rama Develop para la puesta es marcha de la app. 
 </li>
      </li>
      <li><h3>Reuniones:  20/10/2024 </h3>
