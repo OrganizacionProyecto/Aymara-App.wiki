@@ -202,15 +202,14 @@
 
 
   </ul>
-  <li><h2>Daily Meeting : 20/09/2024</h2></li>
+  <li><h2>Daily Meeting : </h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
-     Realizar una revisión diaria del progreso del Sprint 2.</li>
+     Reunion con todo el equipo para la realización del Sprint 2. Donde hicimos la división de tareas entre los integrantes del equipo </li>
      </li>
-     <li><h3>Reuniones:</h3>
+     <li><h3>Reuniones: 20/09/2024 </h3>
          <ul>
-
-  </ul> 
+     Reunion con todo el equipo para la realización del Sprint 2. Donde hicimos la división de tareas entre los integrantes del equipo   </ul> 
   
 
   </ul> 
