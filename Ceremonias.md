@@ -287,13 +287,13 @@ TODOS PRESENTES
 </li>
      </li>
      <li><h3>Reuniones:  20/10/2024 </h3>
-         <ul>
+         <ul> Ultimamos detalles de código, diseño, CRUD, escenarios de Testing y Plan de Seguridad de la app.
   <li><h3>Participantes: TODOS PRESENTES 
 
                             * Camino Alonso Joaquin Nicolas
-                            *  Martin, Nicolas Emanuel   
+                            * Martin, Nicolas Emanuel   
                             * Figueroa, Nicolas 
-                            *  Coronel, Maria 
+                            * Coronel, Maria 
                             * Camino, Walter Daniel 
                             * Cogot, Cecilia Edith  
                             * Bonzon, Gabriel Ignacio 
