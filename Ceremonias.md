@@ -242,7 +242,8 @@ TODOS PRESENTES
      </li>
      <li><h3>Reuniones: 25/09/2024 </h3>
          <ul>
-     Reunion con todo el equipo ; Donde hicimos la división de tareas entre los integrantes del equipo   </ul> 
+     Reunion con todo el equipo: Confeccion y acuerdo de formatos de texto, colores de fondos y logo.
+Estructura navbar e iconos de menues.   </ul> 
    <li><h3>Participantes: TODOS PRESENTES 
 
                             * Camino Alonso Joaquin Nicolas
