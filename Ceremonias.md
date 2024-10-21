@@ -220,7 +220,7 @@
                             * Cogot, Cecilia Edith  
                             * Bonzon, Gabriel Ignacio 
                             * Acosta Gomez, Antonella 
-                            * Colado, Maria Belen</h3> 
+                            * Colado, Maria Belen
   
 
   </ul> 
