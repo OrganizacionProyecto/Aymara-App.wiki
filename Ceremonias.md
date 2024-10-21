@@ -208,8 +208,7 @@ TODOS PRESENTES
                             * Bonzon, Gabriel Ignacio 
                             * Acosta Gomez, Antonella 
                             * Colado, Maria Belen 
-     Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
-     <li><h3>Agenda:</h3>
+     Equipo de Desarrollo (Frontend y Backend) y Scrum Master.
 
 
   </ul>
@@ -239,13 +238,25 @@ TODOS PRESENTES
   </ul>
   <li><h2>Daily Meeting : </h2></li>
   <ul>
-     <li><h3>Objetivo:</h3>
+     <li><h3>Objetivo:se optimizaron detalles de Activitys </h3>
      Reunion con todo el equipo para la realización del Sprint 2.  </li>
      </li>
      <li><h3>Reuniones: 10/10/2024 </h3>
          <ul>
+  <li><h3>Participantes: TODOS PRESENTES 
 
- Review (Revisión del Sprint)
+                            * Camino Alonso Joaquin Nicolas
+                            *  Martin, Nicolas Emanuel   
+                            * Figueroa, Nicolas 
+                            *  Coronel, Maria 
+                            * Camino, Walter Daniel 
+                            * Cogot, Cecilia Edith  
+                            * Bonzon, Gabriel Ignacio 
+                            * Acosta Gomez, Antonella 
+                            * Colado, Maria Belen
+ 
+
+Review (Revisión del Sprint)
 
   <ul>
      <li><h3>Objetivo:</h3>
