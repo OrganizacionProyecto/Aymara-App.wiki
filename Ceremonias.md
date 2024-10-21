@@ -234,6 +234,29 @@ TODOS PRESENTES
   
 
   </ul> 
+</ul>
+  <li><h2>Daily Meeting : </h2></li>
+  <ul>
+     <li><h3>Objetivo:</h3>
+     Reunion con todo el equipo para la realización del Sprint 2.División de tareas  </li>
+     </li>
+     <li><h3>Reuniones: 25/09/2024 </h3>
+         <ul>
+     Reunion con todo el equipo ; Donde hicimos la división de tareas entre los integrantes del equipo   </ul> 
+   <li><h3>Participantes: TODOS PRESENTES 
+
+                            * Camino Alonso Joaquin Nicolas
+                            *  Martin, Nicolas Emanuel   
+                            * Figueroa, Nicolas 
+                            *  Coronel, Maria 
+                            * Camino, Walter Daniel 
+                            * Cogot, Cecilia Edith  
+                            * Bonzon, Gabriel Ignacio 
+                            * Acosta Gomez, Antonella 
+                            * Colado, Maria Belen
+  
+
+  </ul> 
 
   </ul>
   <li><h2>Daily Meeting : </h2></li>
