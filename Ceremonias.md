@@ -235,7 +235,18 @@ TODOS PRESENTES
   
 
   </ul> 
-  <li><h2>Review (Revisión del Sprint)</h2></li>
+
+  </ul>
+  <li><h2>Daily Meeting : </h2></li>
+  <ul>
+     <li><h3>Objetivo:</h3>
+     Reunion con todo el equipo para la realización del Sprint 2.  </li>
+     </li>
+     <li><h3>Reuniones: 10/10/2024 </h3>
+         <ul>
+
+ Review (Revisión del Sprint)
+
   <ul>
      <li><h3>Objetivo:</h3>
      Mostrar el trabajo completado durante el Sprint 2 y obtener retroalimentación.</li>
