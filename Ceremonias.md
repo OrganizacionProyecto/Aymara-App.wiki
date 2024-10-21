@@ -238,7 +238,7 @@ TODOS PRESENTES
   <li><h2>Daily Meeting : </h2></li>
   <ul>
      <li><h3>Objetivo:</h3>
-    Aunar criterios de diseño y creación de Activity´s grupales  </li>
+    Aunar criterios de diseño y creación de Activitys grupales  </li>
      </li>
      <li><h3>Reuniones: 25/09/2024 </h3>
          <ul>
@@ -266,7 +266,7 @@ Estructura navbar e iconos de menues.   </ul>
     Optimizar detalles de Activitys. Fusionar Activitys grupales a Activity Main. 
 </li>
      </li>
-     <li><h3>Reuniones con todo el equipo:  10/10/2024 </h3>
+     <li><h3>Reuniones:  10/10/2024 </h3>
          <ul>
   <li><h3>Participantes: TODOS PRESENTES 
 
@@ -279,6 +279,28 @@ Estructura navbar e iconos de menues.   </ul>
                             * Bonzon, Gabriel Ignacio 
                             * Acosta Gomez, Antonella 
                             * Colado, Maria Belen
+
+ </ul>
+  <li><h2>Daily Meeting : </h2></li>
+  <ul>
+     <li><h3>Objetivo: </h3>
+    Unificar las ramas de los subgrupos de desarrolladores a la rama Develop para la puesta es marcha de la app 
+</li>
+     </li>
+     <li><h3>Reuniones:  20/10/2024 </h3>
+         <ul>
+  <li><h3>Participantes: TODOS PRESENTES 
+
+                            * Camino Alonso Joaquin Nicolas
+                            *  Martin, Nicolas Emanuel   
+                            * Figueroa, Nicolas 
+                            *  Coronel, Maria 
+                            * Camino, Walter Daniel 
+                            * Cogot, Cecilia Edith  
+                            * Bonzon, Gabriel Ignacio 
+                            * Acosta Gomez, Antonella 
+                            * Colado, Maria Belen
+ 
  
 
 Review (Revisión del Sprint)
