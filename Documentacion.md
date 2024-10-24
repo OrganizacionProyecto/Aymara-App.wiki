@@ -13,4 +13,6 @@ Link del documento:
 # Test Case:
 Link del documento:
 [Test Case](https://docs.google.com/spreadsheets/d/1cLNp9II2041m4myZ8GhNLNgIDBLMPcGf/)
-
+# Analisis de Accesibilidad:
+Link del documento:
+[Accesibilidad](https://docs.google.com/document/d/1xsCztE-Ua7fAxklVg1KcuvbWVyDJlyQ_ViWKxPybp68/)
