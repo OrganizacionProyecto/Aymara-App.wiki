@@ -16,3 +16,9 @@ Link del documento:
 # Analisis de Accesibilidad:
 Link del documento:
 [Accesibilidad](https://docs.google.com/document/d/1xsCztE-Ua7fAxklVg1KcuvbWVyDJlyQ_ViWKxPybp68/)
+# Video de navegabilidad de la App:
+Link del video:
+[Navegabilidad](https://drive.google.com/file/d/1iXqJgXoUqSxUZJByTfWNughpqXgy8_7c/view?usp=sharing)
+# Video de seguridad de la App:
+Link del video:
+[Seguridad](https://drive.google.com/file/d/1L8Yt-kSmlzcng5CkOVLJjcLxNH_vB1J3/view?usp=sharing)
