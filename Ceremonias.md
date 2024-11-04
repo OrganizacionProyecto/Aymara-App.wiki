@@ -349,13 +349,36 @@ Review (Revisión del Sprint)
   </ul> 
   <li><h2>Retrospective (Retrospectiva del Sprint)</h2></li>
   <ul>
-     <li><h3>Objetivo:</h3>
+     <li><h3>Objetivo:Analizar el rendimiento del equipo y los logros en el sprint actual para la app Aymara.</h3>
      Reflexionar sobre el Sprint 2 y buscar mejoras en el proceso.</li>
-     <li><h3>Fecha de la Ceremonia:</h3> 
+     <li><h3>Fecha de la Ceremonia:Lunes 4 de Noviembre</h3> 
      .</li>
-     <li><h3>Participantes:</h3> 
+     <li><h3>Participantes:
+ TODOS PRESENTES 
+
+                            * Camino Alonso Joaquin Nicolas
+                            * Martin, Nicolas Emanuel   
+                            * Figueroa, Nicolas 
+                            * Coronel, Maria 
+                            * Camino, Walter Daniel 
+                            * Cogot, Cecilia Edith  
+                            * Bonzon, Gabriel Ignacio 
+                            * Acosta Gomez, Antonella 
+                            * Colado, Maria Belen </h3> 
      Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
-     <li><h3>Agenda:</h3>
+     <li><h3>Agenda:
+1.	Lo que salió bien 
+Revisión y ejecución de Tareas : Se dedico tiempo en el planning para analizar tareas relacionadas con la performance de la app.
+Funcionalidad de la App: Se logra con éxito que la App funcione de acuerdo a lo que se ha requerido.
+Colaboración en equipo: Hubo buena sincronización entre los miembros del equipo lo que facilitó la detección temprana de errores.
+2. Lo que no salió tan bien 
+Problemas con algunos archivos que no se subían bien: Se encontraron inconsistencias con los archivos que estaban en github y los que se actualizaban en Android Studio.
+Tiempo de configuración de entornos: Se perdió tiempo configurando el entorno.
+Estimaciones de tiempo: Algunas tareas nos tomaron más tiempo del planeado.
+3. Ideas de mejora 
+Completar algunas funcionalidades. 
+Establecer un tiempo dedicado para revisiones de código más frecuentes, asegurando calidad y reduciendo posibles errores.
+</h3>
      </li>
   </ul> 
 </ul>
