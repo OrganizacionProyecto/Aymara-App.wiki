@@ -305,13 +305,45 @@ TODOS PRESENTES
 Review (Revisión del Sprint)
 
   <ul>
-     <li><h3>Objetivo:</h3>
+     <li><h3>Objetivo: Revisar y mostrar el trabajo completado durante el Sprint 2, evaluar su alineación con los objetivos de producto, y recibir retroalimentación de los participantes para futuras mejoras.</h3>
      Mostrar el trabajo completado durante el Sprint 2 y obtener retroalimentación.</li>
-     <li><h3>Fecha de la ceremonia:</h3> 
+     <li><h3>Fecha de la ceremonia: </h3> 
      .</li>
-     <li><h3>Participantes:  </h3> 
-     Equipo de Desarrollo (Frontend y Backend) y Scrum Master.</li>
-     <li><h3>Agenda:</h3>
+     <li><h3>Participantes: Martes 29 de octubre. </h3> 
+     Equipo de Desarrollo (Frontend y Backend) y Scrum Master: Participantes
+•	Todos presentes:
+•	* Camino Alonso Joaquin Nicolas
+•	* Martin, Nicolas Emanuel
+•	* Figueroa, Nicolas 
+•	* Coronel, Maria
+•	* Camino, Walter Daniel 
+•	* Cogot, Cecilia Edith 
+•	* Bonzon, Gabriel Ignacio
+•	* Acosta Gomez, Antonella
+•	* Colado, Maria Belen
+Scrum Master: Responsable de facilitar la ceremonia y asegurar que el equipo reciba feedback útil.
+•	Profesores: Actuaron como observadores y asesores, proporcionando orientación adicional.
+
+</li>
+     <li><h3>Agenda: 
+1.	Introducción y Objetivos
+o	Breve introducción sobre los objetivos del Sprint 2 y el valor esperado de las funcionalidades desarrolladas.
+2.	Demostración del Trabajo Completo
+o	Presentación de las funcionalidades implementadas:
+	Resumen de nuevas características, mejoras y correcciones de errores.
+	Demostración de las historias de usuario completadas.
+3.	Feedback y Comentarios
+o	Retroalimentación recibida de los profesores y del equipo.
+o	Discusión sobre mejoras, ajustes o posibles adiciones para próximas iteraciones.
+4.	Revisión de Métricas del Sprint
+o	Evaluación del progreso en comparación con los objetivos iniciales (por ejemplo, cantidad de historias de usuario completadas vs. planificadas).
+o	Análisis de puntos fuertes y áreas de mejora en el desarrollo.
+5.	Conclusiones y Próximos Pasos
+o	Resumen de las principales conclusiones obtenidas de la revisión.
+o	Priorización de las mejoras propuestas para incluirlas en el siguiente sprint.
+o	Anuncio de la fecha para la siguiente ceremonia.
+
+</h3>
   
   </ul> 
   <li><h2>Retrospective (Retrospectiva del Sprint)</h2></li>
