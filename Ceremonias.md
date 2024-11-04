@@ -310,19 +310,21 @@ Review (Revisión del Sprint)
      <li><h3>Fecha de la ceremonia: </h3> 
      .</li>
      <li><h3>Participantes: Martes 29 de octubre. </h3> 
-     Equipo de Desarrollo (Frontend y Backend) y Scrum Master: Participantes
-•	Todos presentes:
-•	* Camino Alonso Joaquin Nicolas
-•	* Martin, Nicolas Emanuel
-•	* Figueroa, Nicolas 
-•	* Coronel, Maria
-•	* Camino, Walter Daniel 
-•	* Cogot, Cecilia Edith 
-•	* Bonzon, Gabriel Ignacio
-•	* Acosta Gomez, Antonella
-•	* Colado, Maria Belen
-Scrum Master: Responsable de facilitar la ceremonia y asegurar que el equipo reciba feedback útil.
-•	Profesores: Actuaron como observadores y asesores, proporcionando orientación adicional.
+     TODOS PRESENTES 
+
+                            * Camino Alonso Joaquin Nicolas
+                            * Martin, Nicolas Emanuel   
+                            * Figueroa, Nicolas 
+                            * Coronel, Maria 
+                            * Camino, Walter Daniel 
+                            * Cogot, Cecilia Edith  
+                            * Bonzon, Gabriel Ignacio 
+                            * Acosta Gomez, Antonella 
+                            * Colado, Maria Belen 
+     Equipo de Desarrollo (Frontend y Backend) y Scrum Master.
+
+**Scrum Master:** Responsable de facilitar la ceremonia y asegurar que el equipo reciba feedback útil.
+•	**Profesores:** Actuaron como observadores y asesores, proporcionando orientación adicional.
 
 </li>
      <li><h3>Agenda: 
