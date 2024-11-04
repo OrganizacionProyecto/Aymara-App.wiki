@@ -326,22 +326,23 @@ Scrum Master: Responsable de facilitar la ceremonia y asegurar que el equipo rec
 
 </li>
      <li><h3>Agenda: 
-1.	Introducción y Objetivos
-o	Breve introducción sobre los objetivos del Sprint 2 y el valor esperado de las funcionalidades desarrolladas.
-2.	Demostración del Trabajo Completo
-o	Presentación de las funcionalidades implementadas:
-	Resumen de nuevas características, mejoras y correcciones de errores.
-	Demostración de las historias de usuario completadas.
-3.	Feedback y Comentarios
-o	Retroalimentación recibida de los profesores y del equipo.
-o	Discusión sobre mejoras, ajustes o posibles adiciones para próximas iteraciones.
-4.	Revisión de Métricas del Sprint
-o	Evaluación del progreso en comparación con los objetivos iniciales (por ejemplo, cantidad de historias de usuario completadas vs. planificadas).
-o	Análisis de puntos fuertes y áreas de mejora en el desarrollo.
-5.	Conclusiones y Próximos Pasos
-o	Resumen de las principales conclusiones obtenidas de la revisión.
-o	Priorización de las mejoras propuestas para incluirlas en el siguiente sprint.
-o	Anuncio de la fecha para la siguiente ceremonia.
+ <li>Definir los roles de los miembros del equipo Scrum (Scrum master y Developer team). Documentar en la Wiki del Proyecto.<li>
+<li>1.	Introducción y Objetivos<li>
+<li>o	Breve introducción sobre los objetivos del Sprint 2 y el valor esperado de las funcionalidades desarrolladas.<li>
+<li>2.	Demostración de funcionamiento de la app completa<li>
+<li>o	Presentación de las funcionalidades implementadas:<li>
+<li>	Resumen de nuevas características, mejoras y correcciones de errores.<li>
+<li>	Demostración de las historias de usuario completadas.<li>
+<li>3.	Feedback y Comentarios<li>
+<li>o	Retroalimentación recibida de los profesores y del equipo.<li>
+<li>o	Discusión sobre mejoras, ajustes o posibles adiciones para próximas iteraciones.<li>
+<li>4.	Revisión de Métricas del Sprint<li>
+<li>o	Evaluación del progreso en comparación con los objetivos iniciales (por ejemplo, cantidad de historias de usuario completadas vs. planificadas).<li>
+<li>o	Análisis de puntos fuertes y áreas de mejora en el desarrollo.<li>
+<li>5.	Conclusiones y Próximos Pasos<li>
+<li>o	Resumen de las principales conclusiones obtenidas de la revisión.<li>
+<li>o	Priorización de las mejoras propuestas para incluirlas en el siguiente sprint.<li>
+<li>o	Anuncio de la fecha para la siguiente ceremonia.<li>
 
 </h3>
   
